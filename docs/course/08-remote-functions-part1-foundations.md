@@ -56,9 +56,10 @@ const config = {
 export default config;
 ```
 
-> 🔬 **Note for this repo:** the reference app does not enable these flags today (it has no `.remote.ts`
-> files yet). The snippets here are the canonical setup; enabling them opts the whole app into the
-> experimental async runtime (Module 05), so do it deliberately.
+> 🔬 **Note for this repo:** both flags are enabled in `svelte.config.js`, and the capstone at
+> `src/routes/roomboard/` (with `data.remote.ts`) is a working reference for everything in Modules
+> 08–11. Enabling the flags opts the whole app into the experimental async runtime (Module 05), so in
+> your own projects do it deliberately.
 
 ## 8.3 The `.remote.ts` file and the four flavors
 

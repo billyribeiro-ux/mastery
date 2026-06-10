@@ -104,7 +104,10 @@ bytes**, not re‑renders:
 
 ## 12.6 The capstone project
 
-Build **"RoomBoard"** — a live trading‑room dashboard — exercising the whole course:
+Build **"RoomBoard"** — a live trading‑room dashboard — exercising the whole course. A working
+reference implementation ships in this repo at `src/routes/roomboard/` (`data.remote.ts` for all the
+remote functions, `+page.svelte` for the async UI, `src/lib/server/roomboard/` for the data layer with
+unit tests, `src/hooks.server.ts` for the demo auth). Build your own before reading it:
 
 1. **Shell**: prerendered marketing landing (`prerender = true`) + an authed app section (SSR).
 2. **Auth**: `hooks.server.ts` sets `locals.user`; remote functions enforce authn/authz.

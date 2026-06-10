@@ -5,7 +5,9 @@ import type { Seo } from '$lib/config/site';
 declare global {
 	namespace App {
 		// interface Error {}
-		// interface Locals {}
+		interface Locals {
+			user: { id: string; name: string } | null;
+		}
 		interface PageData {
 			seo?: Seo;
 		}
